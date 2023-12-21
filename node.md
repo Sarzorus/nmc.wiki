@@ -1,0 +1,1 @@
+I'm initially using node v21.5.0. I'm on a ubuntu based distro so I'm installing it from [node-source](https://github.com/nodesource/distributions).
