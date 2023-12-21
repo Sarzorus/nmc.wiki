@@ -7,4 +7,4 @@ Currently the NMC is in pre-alpha development and hasn't completed it's initial 
 
 # Dependencies
 I want to document the dependencies and licenses that were in use when I added them. This doesn't include system level dependencies like libnfc just the node dependencies at the moment. I will add the lower level dependencies as well once I have time. 
-* [node-nfc](/nfc)
+* [node-nfc](nfc)
